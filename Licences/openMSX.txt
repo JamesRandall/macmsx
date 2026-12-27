@@ -1,0 +1,16 @@
+What MacMSX knows of particular cartridges and ROMs by what's in them was taken from openMSX's lists:
+core/src/data/mappers.bin (which mapper each of many cartridges has) from its software database, and
+core/src/data/roms.txt (which BIOS, sub-ROM, disc ROM and so on is which) from its machines' descriptions.
+https://github.com/openMSX/openMSX
+
+The software database:
+Copyright 2003 Nicolas Beyaert (Initial Database)
+Copyright 2004-2013 BlueMSX Team
+Copyright 2005-2026 openMSX Team
+Generation MSXIDs by www.generation-msx.nl
+
+The rest: Copyright the openMSX Team
+
+openMSX's README says that its files are "licensed under the GNU Public License (GPL)" unless they say
+otherwise, and these files don't, nor say which version. So, as every version of that licence allows, they're
+used here under version 3, which is in MacMSX's own LICENSE.

@@ -1,0 +1,58 @@
+{
+  "name": "macmsx-debug",
+  "displayName": "MacMSX: MSX debugger",
+  "description": "Debug MSX, MSX2 and MSX2+ programs on MacMSX: breakpoints in your source, stepping forwards and backwards, registers, memory, disassembly and watchpoints.",
+  "version": "0.1.0",
+  "publisher": "AcornPlayground",
+  "license": "GPL-3.0-or-later",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Debuggers"],
+  "keywords": ["msx", "msx2", "z80", "assembly", "emulator"],
+  "main": "./extension.js",
+  "activationEvents": ["onDebugResolve:macmsx", "onDebugDynamicConfigurations:macmsx"],
+  "contributes": {
+    "configuration": {
+      "title": "MacMSX",
+      "properties": {
+        "macmsx.server": {
+          "type": "string",
+          "default": "",
+          "description": "Where macmsx-mcp is. Leave it empty to use the one in MacMSX, wherever the app is."
+        }
+      }
+    },
+    "breakpoints": [{ "language": "asm" }, { "language": "z80" }, { "language": "z80-asm" }, { "language": "z80-asm-collection" }, { "language": "z80-macroasm" }, { "language": "plaintext" }],
+    "debuggers": [
+      {
+        "type": "macmsx",
+        "label": "MacMSX (MSX)",
+        "configurationAttributes": {
+          "launch": {
+            "required": ["program"],
+            "properties": {
+              "program": { "type": "string", "description": "What to run: Z80 source (assembled by MacMSX, with its lines and labels), or a BASIC program, cartridge, disc or tape." },
+              "symbols": { "type": "string", "description": "A symbol file to take names from, when the program isn’t source: a .sym, SDCC’s .noi or .map, or lines of “name equ address”." },
+              "disc": { "type": "string", "description": "A disc or tape to put in with the program." },
+              "stopOnEntry": { "type": "boolean", "default": false, "description": "Stop at the program's first instruction, if it's source." },
+              "window": { "type": "boolean", "default": true, "description": "Run in the MacMSX window. Otherwise on a hidden MSX." }
+            }
+          },
+          "attach": {
+            "properties": {
+              "symbols": { "type": "string", "description": "A symbol file to take names from." },
+              "stopOnEntry": { "type": "boolean", "default": false, "description": "Stop as soon as it's attached." }
+            }
+          }
+        },
+        "initialConfigurations": [
+          { "type": "macmsx", "request": "launch", "name": "Run on MacMSX", "program": "${workspaceFolder}/main.asm" }
+        ],
+        "configurationSnippets": [
+          { "label": "MacMSX: Run a program", "body": { "type": "macmsx", "request": "launch", "name": "Run on MacMSX", "program": "^\"\\${workspaceFolder}/${1:main.asm}\"" } },
+          { "label": "MacMSX: Run a program, with symbols", "body": { "type": "macmsx", "request": "launch", "name": "Run it on MacMSX", "program": "^\"\\${workspaceFolder}/${1:dist/game.rom}\"", "symbols": "^\"\\${workspaceFolder}/${2:build/game.sym}\"" } },
+          { "label": "MacMSX: Attach to the MSX in the window", "body": { "type": "macmsx", "request": "attach", "name": "Attach to MacMSX" } }
+        ]
+      }
+    ]
+  }
+}

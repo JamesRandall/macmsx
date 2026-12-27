@@ -1,0 +1,5 @@
+module CMsx {
+    header "msx.h"
+    link "msx"
+    export *
+}

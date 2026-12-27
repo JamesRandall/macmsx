@@ -1,0 +1,107 @@
+resources/roms/roms.zip has zerobas, from https://github.com/andete/zerobas (its build of commit db9b708), exactly as it's distributed. Its licence, that of the C-BIOS it's built on, and that of its kanji font:
+
+========================================================================
+BSD 2-Clause License
+
+Copyright (c) 2026 Joost Yervante Damad <joost@damad.be>
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+========================================================================
+C-BIOS licence -- reproduced verbatim from doc/cbios.txt of C-BIOS at the tag
+the patches in this directory are pinned to (v0.31; v0.30 and v0.29-3-gb5ad9cb earlier on 2026-11-11).
+
+zerobas's shipped patches (dist/zerobas-main-eu.ips / .bps in dist/) carry
+compiled bytes of C-BIOS source as edited by the patches here, so they
+redistribute C-BIOS in binary form; BSD-2 clause 2 asks for this notice to
+travel with them. zerobas's own work is BSD-2-Clause too, under its own copyright
+(LICENSE).
+
+-------------------------------------------------------------------------------
+
+License
+-------
+
+Copyright (c) 2002-2005 BouKiCHi.  All rights reserved.
+Copyright (c) 2003 Reikan.  All rights reserved.
+Copyright (c) 2004-2006,2008-2010 Maarten ter Huurne.  All rights reserved.
+Copyright (c) 2004-2006,2008-2011 Albert Beevendorp.  All rights reserved.
+Copyright (c) 2004-2005 Patrick van Arkel.  All rights reserved.
+Copyright (c) 2004,2010-2011 Manuel Bilderbeek.  All rights reserved.
+Copyright (c) 2004-2006 Joost Yervante Damad.  All rights reserved.
+Copyright (c) 2004-2006 Jussi Pitkänen.  All rights reserved.
+Copyright (c) 2004-2007 Eric Boon.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+========================================================================
+The characters in kanji16.bin and kanji8.bin
+============================================
+
+They are the 16-dot Gothic face of the Shinonome font family 0.9.11, designed by Yasuyuki Furukawa and maintained by
+/efont/, the Electronic Font Open Laboratory (http://openlab.jp/efont/). Two changes: the symbols Shinonome had taken from
+X11's jiskan16 font are left out (jiskan16 is used "by permission" and is not public domain), and the kana WI is from
+Shinonome's Mincho face. The symbols left out are drawn by tools/kanji_font.py and are zerobas's own (BSD-2-Clause).
+
+kanji8.bin has the letters of 8x16 dots for the kanji text mode: Shinonome's file shnm8x16r.bdf, without changes. Three
+characters it does not have, $80, $FD and $FE, are drawn by tools/kanji_font.py and are zerobas's own.
+
+Shinonome's licence, as it stands in the archive shinonome-0.9.11p1.tar.bz2
+(SHA-256 95663c95c92ba5765f63ccbdf033eb93b707be01812a989c548db943479c838f):
+
+    ●東雲フォントライセンス
+                                                                    2001
+                                     The Electronic Font Open Laboratory
+                                        http://openlab.ring.gr.jp/efont/
+
+    このアーカイブに含まれるすべてのフォントデータ、ドキュメント、スクリプ
+    ト類はすべて Public Domain で提供されています 。
+
+    但し、日本に於いては現時点で著作権を放棄することは法律上不可能であり、
+    AUTHORS に列挙されている作者がその権利を行使しないと宣言することで実質
+    的な Public Domain であるとします。
+
+    自由な改造、他フォーマットへの変換、組込み、再配布を行うことができます。
+    同時に、これらはすべて完全に無保証です。
+
+In English (our translation): All font data, documents and scripts in this archive are provided in the public domain.
+However, since giving up copyright is not legally possible in Japan at present, they are made public domain in effect by
+the authors listed in AUTHORS declaring that they will not exercise their rights. You may freely modify them, convert them
+to other formats, embed them and redistribute them. All of it comes with no warranty whatsoever.

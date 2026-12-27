@@ -1,0 +1,289 @@
+829c00c3114f25b3 main 0 0 0 AVT DPC-200
+e90f80a61d94c617 main 0 0 2 FRS Acid1Test-slots
+fe0254cbfc11405b sub 0 0 2 FRS Acid1Test-slots
+9efa744be8355675 disk 0 0 TC8566AF FRS Acid1Test-slots
+c5bfa85f7315fb11 sub 0 4000 2 FRS Acid1Test-slots
+cc1744c6c513d640 sub 0 0 2 FRS Acid1Test-slots
+c5bfa85f7315fb11 music 4000 4000 - FRS Acid1Test-slots
+befebc916bfdb5e8 music 0 0 - FRS Acid1Test-slots
+3b02e5f45603df2c main 0 0 2 FRS Acid1Test-slots
+7f115ff923a1cc0d main 0 0 2 FRS Acid2Test-hardware
+ca79a8cc7714a5d4 music 0 0 - FRS Acid2Test-hardware
+5e094fca95ab8e91 main 0 0 0 Al Alamiah AX170
+0340707c5de2310d main 0 8000 0 Al Alamiah AX230
+35195ab67c289a0b main 0 0 1 Al Alamiah AX370
+ee9c6a073766bef2 sub 0 0 1 Al Alamiah AX370
+e998f0c441f4f180 main 0 0 0 Bawareth Ent. for Trade/Daewoo Perfect MSX1
+5aff2d9b6efc723b kanji 0 0 - openMSX Team Boosted MSX2+ JP
+f4433752d3bf876b main 0 0 2 openMSX Team Boosted MSX2+ JP
+aad42ba4289b33d8 music 0 0 - openMSX Team Boosted MSX2+ JP
+dcc3a67732aa01c4 driver 0 0 - openMSX Team Boosted MSX2+ JP
+7ed7c55e0359737a disk 0 0 TC8566AF openMSX Team Boosted MSX2+ JP
+cc57c1dcd7249ea9 main 0 8000 1 openMSX Team Boosted MSX2 EN
+cc57c1dcd7249ea9 sub 8000 4000 1 openMSX Team Boosted MSX2 EN
+fec451b9256570a0 music 0 0 - openMSX Team Boosted MSX2 EN
+dab3e6f368433926 disk 0 0 Philips openMSX Team Boosted MSX2 EN
+c5bfa85f7315fb11 main 8000 8000 2 CIEL (Ademir Carchano) Expert Turbo
+5029cf47031b22bd main 0 0 2 CIEL (Ademir Carchano) Expert Turbo
+302afb5d8be26c75 main 0 0 0 Canon V-10
+8963fc041975f31d main 0 0 0 Canon V-20 (EU)
+d3af963e2529662e main 0 0 0 Canon V-20 (FR)
+0081ea0d25bc5cd8 main 0 0 1 Canon V-25
+b8e30d604d319d51 sub 0 0 1 Canon V-25
+33117c47543a4eb0 disk 0 0 Canon Canon V-30F
+97f9a0b45ee4b34d main 0 0 0 Canon V-8
+a7ed5fd940f4e3a3 main 0 0 0 Casio MX-15
+affa3c5cd8db79a1 main 0 0 1 Daewoo CPC-300
+fb51c505adfbc174 sub 0 0 1 Daewoo CPC-300
+09f7d788698a23aa sub 0 0 1 Daewoo CPC-300E
+22d5f4e522250dc5 kanji 0 0 - Daewoo CPC-400S
+75f5f0a5a2e8f093 main 0 8000 1 Daewoo CPC-400S
+75f5f0a5a2e8f093 sub c000 4000 1 Daewoo CPC-400S
+75f5f0a5a2e8f093 disk 8000 4000 National Daewoo CPC-400S
+a08a940aa8731350 main 0 0 0 Daewoo CPC-51 Zemmix V
+dd3c39c8cfa06ec6 main 0 8000 1 Daewoo CPC-61 Zemmix Super V
+dd3c39c8cfa06ec6 sub 8000 4000 1 Daewoo CPC-61 Zemmix Super V
+171b587bd5a947a1 main 0 0 0 Daewoo DPC-100
+7f8c94cb8913db32 main 0 0 0 Eurohard/Radofin Dragon MSX
+d6720845928ee848 main 0 0 0 Gradiente Expert DD Plus
+f1525de4e0b60a66 disk 0 0 National Gradiente Expert DD Plus
+ef3e010eb57e4476 main 0 0 0 Gradiente Expert XP-800
+db03211b7db46899 kanji 0 0 - Hitachi MB-H70
+a8ccbe66c05d5a8f main 0 0 1 Hitachi MB-H70
+0fbd45ef3dd7bb82 sub 0 0 1 Hitachi MB-H70
+6608250065bfb43b disk 0 0 Philips Hitachi MB-H70
+0cbe0df4af45e8f5 main 0 0 0 Mitsubishi ML-FX1
+c1e46c00f1e38fc9 main 0 0 1 Mitsubishi ML-G10
+e4fdf518a8b9c8ab main 0 0 1 Mitsubishi ML-G1 (ES)
+1e9a955943aeea9b sub 0 0 1 Mitsubishi ML-G1 (ES)
+f7c3ac138918a493 disk 0 0 Philips Mitsubishi ML-G30/model 1
+6069d63c68b03fa5 disk 0 0 Philips Mitsubishi ML-G30/model 2
+30ba1144c872a0bb disk 0 0 Philips Mitsubishi ML-G3 (ES)
+c7a2c5baee6a9f0e main 0 0 0 National CF-1200
+9ed3ab6d893632b9 kanji 0 0 - National FS-4000
+df48902f5f12af88 main 0 0 0 National FS-4000
+77bd67d5d10d459d driver 0 0 - National FS-4000
+df07e89fa0b1c787 driver 0 0 - National FS-4500
+c63db26660da96af driver 0 0 - National FS-4500
+5e872d5853698731 kanji 0 0 - National FS-4600F
+3a9a942ed888dd64 driver 0 0 - National FS-4600F
+073feb8bb645d935 disk 0 0 National National FS-4600F
+78cd7f847e77fd8c disk 0 0 National National FS-4700F
+59967765d6e93289 main 0 0 1 National FS-5000F2
+44e0dd215b2a9f07 main 0 0 1 National FS-5500F1
+4be8371f3b03e70d sub 0 0 1 National FS-5500F1
+54ffdd9daaf5f9ae main 0 0 0 Nikko PC-70100
+69bf27b610e11437 main 0 0 0 Panasonic CF-2700 (DE)
+5e6b1306a30bbb46 main 0 0 0 Panasonic CF-2700 (GB)
+7bbe3f355d312959 main 0 8000 1 Panasonic FS-A1
+7bbe3f355d312959 sub 8000 4000 1 Panasonic FS-A1
+9a62d7a5ccda9742 main 0 8000 1 Panasonic FS-A1F
+9a62d7a5ccda9742 sub 8000 4000 1 Panasonic FS-A1F
+9a62d7a5ccda9742 driver 10000 8000 - Panasonic FS-A1F
+9a62d7a5ccda9742 disk c000 4000 TC8566AF Panasonic FS-A1F
+d552319a19814494 sub 0 0 1 Panasonic FS-A1FM
+141e61cc8e0e5138 disk 0 0 TC8566AF Panasonic FS-A1FM
+e0e99cd91e88ce26 kanji 0 0 - Panasonic FS-A1FX
+623cbca109b6410d main 30000 8000 2 Panasonic FS-A1FX
+623cbca109b6410d sub 38000 4000 2 Panasonic FS-A1FX
+623cbca109b6410d driver 28000 8000 - Panasonic FS-A1FX
+1ef3956f7f918873 driver 0 0 - Panasonic FS-A1FX
+623cbca109b6410d disk 3c000 4000 TC8566AF Panasonic FS-A1FX
+bb59c849898d46a2 disk 0 0 TC8566AF Panasonic FS-A1FX
+28cc0fbab62d9b4f main 70000 8000 2 Panasonic FS-A1WSX
+28cc0fbab62d9b4f music 60000 4000 - Panasonic FS-A1WSX
+6354ccc5c100b1c5 music 0 0 - Panasonic FS-A1WSX
+28cc0fbab62d9b4f sub 78000 4000 2 Panasonic FS-A1WSX
+28cc0fbab62d9b4f disk 7c000 4000 TC8566AF Panasonic FS-A1WSX
+21329398c0f350e3 main 0 0 0 Philips NMS 801
+e761e7081c613ad4 main 10000 8000 1 Philips NMS 8220
+6103b39f1e38d1aa main 0 0 1 Philips NMS 8220
+e761e7081c613ad4 sub 18000 4000 1 Philips NMS 8220
+f5eb0a3960975725 sub 0 0 1 Philips NMS 8220
+ee0d8ccfc2473680 main 0 0 1 Philips NMS 8245/16
+b83770cca8453a15 sub 0 0 1 Philips NMS 8245/16
+58ba1887e8fd21c9 disk 0 0 Philips Philips NMS 8245/16
+b034764e6a8978db main 0 0 1 Philips NMS 8245/19
+fd4bcc81a8160a1d sub 0 0 1 Philips NMS 8245/19
+48f92795133fec19 disk 0 0 Philips Philips NMS 8245/19
+b746192dc333eaf2 main 0 8000 1 Philips NMS 8245
+816ceb21088b116e main 0 8000 1 Philips NMS 8245
+b746192dc333eaf2 sub 8000 4000 1 Philips NMS 8245
+816ceb21088b116e sub 8000 4000 1 Philips NMS 8245
+5c1f9c7fb655e43d sub 0 0 1 Philips NMS 8245
+e7905d16d2ccd57a sub 0 0 1 Philips NMS 8245
+cc57c1dcd7249ea9 disk c000 4000 Philips Philips NMS 8245
+b746192dc333eaf2 disk c000 4000 Philips Philips NMS 8245
+7e6a267e1a3e075d disk c000 4000 Philips Philips NMS 8245
+6acd4261795b6ce5 disk 0 0 Philips Philips NMS 8245
+c3f3ca454d66a0bc disk 0 0 Philips Philips NMS 8245
+c3efedda7ab947a0 disk 0 0 Philips Philips NMS 8250/16
+d18694e9e7040b28 main 0 0 1 Philips NMS 8250/19
+8625c6b633d9cca2 disk 0 0 Philips Philips NMS 8250
+42252cf87deeb581 main 0 0 0 Philips VG 8000/00
+898630ad1497dc9a main 0 0 0 Philips VG 8010/19
+ae4a6632d4456ef4 main 0 0 0 Philips VG 8020/19
+0de3c80205756056 main 0 0 1 Philips VG 8230
+3288894e1be6af70 sub 0 0 1 Philips VG 8230
+b43a4be5c754f68d disk 0 0 Philips Philips VG 8230
+0f5798850d11b316 disk 0 0 Philips Philips VG 8230
+5e1a4bd6826b2930 main 0 0 1 Philips VG 8235/00
+c289dad246364e2d sub 0 0 1 Philips VG 8235/00
+959060445e92eb98 disk 0 0 Philips Philips VG 8235/00
+7ce255ab63ba79f8 disk 0 0 Philips Philips VG 8235/00
+95265cc2c5e6a2f3 disk 0 0 Philips Philips VG 8235/00
+cef16eb95502ba6a main 0 0 1 Philips VG 8235/02
+7b4a96402847decf sub 0 0 1 Philips VG 8235/02
+17997ca299dbcb21 disk 0 0 Philips Philips VG 8235/02
+3926cdd91fa89657 main 0 0 1 Philips VG 8235/19
+792e6b2814ab783d sub 0 0 1 Philips VG 8235/19
+aed03457fbae48fd disk 0 0 Philips Philips VG 8235/19
+8954e59aa79310c7 disk 0 0 Philips Philips VG 8235/19
+742375e636b6819b disk 0 0 Philips Philips VG 8235/19
+1ee2abc68a81ae7e disk 0 0 Philips Philips VG 8235/20
+20218b02c893f303 main 0 0 0 Sanyo MPC-11/Wavy11
+4d0c37ad722366ac main 0 0 0 Sanyo MPC-2/Wavy2
+7850264dead5b05d main 0 0 1 Sanyo MPC-2300
+99990f4b262c6c6e sub 0 0 1 Sanyo MPC-2300
+bdbc75aacba4ea0f disk 0 0 Philips Sanyo MPC-25FD
+58ac78bba29a0664 disk 0 0 Philips Sanyo MPC-25FD
+50f4098a77e7af70 disk 0 0 Philips Sanyo MPC-25FS
+38a645febd0e0fe8 main 0 0 0 Sanyo MPC-64
+4ce41fcc1a603411 main 0 0 1 Sanyo PHC-23
+fd9fa78bac25aa3c sub 0 0 1 Sanyo PHC-23
+b1cce60ef61c058f main 0 0 0 Sanyo PHC-28S
+84a645becec0a25d kanji 0 0 - Sanyo PHC-35J
+b6f2ca2e8a18d6c7 main 10000 8000 2 Sanyo PHC-70FD
+b6f2ca2e8a18d6c7 sub 18000 4000 2 Sanyo PHC-70FD
+b6f2ca2e8a18d6c7 driver 8000 8000 - Sanyo PHC-70FD
+b6f2ca2e8a18d6c7 disk 1c000 4000 TC8566AF Sanyo PHC-70FD
+b6f2ca2e8a18d6c7 music 0 4000 - Sanyo PHC-70FD
+bcdb4dae303dfe52 kanji 0 0 - Sanyo PHC-70FD2
+a427b0c9a344c87b disk 0 0 Sanyo Sanyo PHC-77
+663f8c512d04d213 main 0 0 0 Sharp HB-8000 v1.1
+9425815446d46805 main 0 0 0 Sharp HB-8000 v1.2
+5e7c8eab238712d1 main 0 0 0 Sony HB-101P
+6acaf2eeb57f65f7 kanji 0 0 - Sony HB-11
+6716404cf248f92d main 0 0 0 Sony HB-11
+63050d2d21214a72 main 0 0 0 Sony HB-20P
+be86a0c2004142f2 disk 0 0 Sony Sony HB-701FD
+12f2cc79b3d09723 disk 0 0 Sony Sony HB-F1XD
+218d91eb6df2823c kanji 0 0 - Sony HB-F1XDJ
+f2a1d326d72d4c70 main 0 8000 2 Sony HB-F1XDJ
+e2fbd56e42da6376 main 0 0 2 Sony HB-F1XDJ
+f2a1d326d72d4c70 sub 8000 4000 2 Sony HB-F1XDJ
+f2a1d326d72d4c70 driver 10000 8000 - Sony HB-F1XDJ
+f2a1d326d72d4c70 disk c000 4000 Sony Sony HB-F1XDJ
+c1bb307a570ab833 disk 0 0 Sony Sony HB-F1XDJ
+f2a1d326d72d4c70 music 18000 4000 - Sony HB-F1XDJ
+174c9254f09d9936 main 0 0 2 Sony HB-F1XV
+5a4e7dbbfb759109 disk 0 0 Sony Sony HB-F1XV
+e93b8da1e8dddbb3 disk 0 0 Sony Sony HB-F500
+1566532146fcfc28 disk 0 0 Sony Sony HB-F500P
+24624c5fa3a8069b sub 0 0 1 Sony HB-F700P
+3376cf9dd2b1ac9b disk 0 0 Sony Sony HB-F700P
+7dcd434d9a244e23 disk 0 0 Sony Sony HB-F700P
+4811956f878c3e03 main 0 0 1 Sony HB-F700S
+fc760d1d7b16370a disk 0 0 Sony Sony HB-F900
+7f440ec7295d889b main 0 0 1 Sony HB-F9P Russian
+a6d7b1fd4ee896ca sub 0 0 1 Sony HB-F9P Russian
+1166a93d7185ba02 sub 0 4000 1 Sony HB-F9S
+ea6a82cf8c6e65eb main 0 0 0 Spectravideo SVI-728
+1c89e63aed929064 main 0 0 0 Spectravideo SVI-728 (DK)
+82415ee031721d19 main 0 0 0 Spectravideo SVI-728 (ES)
+87f4d0fa58cfe9ce main 0 0 0 Spectravideo SVI-728 (SE)
+654ea61ab42d7046 main 0 0 0 Spectravideo SVI-728 (SE)
+c53b3f2c00f31683 main 0 0 0 Spectravideo SVI-738 X'PRESS
+99a40266bc296cef disk 0 0 National Spectravideo SVI-738 X'PRESS
+55d5d1fd57d35384 disk 0 0 National Spectravideo SVI-738 X'PRESS
+465fab904a22b3e2 disk 0 0 National Spectravideo SVI-738 X'PRESS
+fc3a4872f27dd8ce main 0 0 0 Spectravideo SVI-738 X'PRESS (DE)
+1bda5af20cb86565 main 0 0 0 Spectravideo SVI-738 X'PRESS (DK)
+c90077ed84133a94 main 0 0 0 Spectravideo SVI-738 X'PRESS (PL)
+d5bf4814ea694481 main 0 0 0 Talent DPC-200
+7bba23669b7abfb6 main 0 0 1 Talent TPC-310
+39dfc46260f99b67 sub 0 0 1 Talent TPC-310
+7a69e9b9595f3b00 main 0 0 1 Toshiba FS-TM1
+a4bdbdb20bf9fd3c sub 0 0 1 Toshiba FS-TM1
+4dad9de7c28b4523 main 0 0 0 Toshiba HX-10
+01600d06d83072d4 main 0 0 0 Toshiba HX-21
+6ecf73a1dd55b363 sub 0 4000 1 Toshiba HX-23
+5e057526fe39d79e main 0 8000 1 Toshiba HX-33
+5e057526fe39d79e sub 8000 4000 1 Toshiba HX-33
+c88ef953b21370cb disk 0 0 Toshiba Toshiba HX-34
+c991440778d5dc9b disk 4000 4000 Victor Victor HC-90A
+a7a34671bddb48fa disk 0 0 Victor Victor HC-95A
+f4dba5ba267b5dd1 kanji 0 0 - Mitsubishi ML-TS2
+bb608fe748ee88d4 main 0 0 1 Mitsubishi ML-TS2
+afd6b92cc7c4b7ae main 0 0 0 Yamaha AX150
+079c018739c37485 main 0 0 0 Yamaha AX150
+ebb76f9061e87536 sub 0 0 1 Yamaha AX350II
+358e69f427390041 disk 0 0 National Yamaha AX350II
+4cbceba8f37f0827 sub 0 0 1 Yamaha AX350IIF
+bd0ad648d728c691 disk 0 0 National Yamaha AX350IIF
+dd1b577ea3ea69de main 0 0 1 Yamaha AX500
+80872d997d18e1a6 main 0 0 1 Yamaha AX500
+7f86af13e81259a0 sub 0 0 1 Yamaha AX500
+a953bef071b603d6 disk 0 0 National Yamaha AX500
+ea4a723cf098be7d main 0 0 0 Yamaha CX5MII/128
+521928db7bc81a8d main 0 0 0 Yamaha CX5MII/128
+c2340313bfda7511 sub 0 0 0 Yamaha CX5MII/128
+df503d6f5d72a2a3 sub 0 0 0 Yamaha CX5MII/128
+0dde59e8d98fa524 main 0 0 0 Yamaha CX5MII
+0ce800666c0d66bc sub 0 0 0 Yamaha CX5MII
+706dd67036baeec7 main 0 0 0 Yamaha CX5MU
+0f851ee7a1cf7981 main 0 0 1 Yamaha YIS-503IIIR
+03bf6d2ac86f5c9a sub 0 0 1 Yamaha YIS-503IIIR
+807a823d4cac527c main 0 0 0 Yamaha YIS-503IIR
+3a481c7b7e4f0406 disk 0 0 National Yamaha YIS-805/128R2
+609dbcbd2add2813 main 0 0 1 Yamaha YIS-805/256
+5d04cfc0ee49aa01 sub 0 4000 1 Yamaha YIS-805/256
+5d04cfc0ee49aa01 disk 4000 4000 National Yamaha YIS-805/256
+fc71561a64f73da0 kanji 0 0 - ASCII Japanese MSX-Write
+633ad62599361bbb disk 0 0 AVT AVT DPF-550
+dde213b6d9324b94 main 0 0 0 Philips/MSXPro MSX-Audio
+05e9f40bb7bdc46b main 0 0 0 Philips/MSXPro MSX-Audio
+19bf90b8d2e695ff music 0 0 - Checkmark FM Stereo PAK
+06d44926ab82ac69 disk 0 0 National Computer Mates Disk Interface
+a363015286341ffa disk 0 0 Microsol Digital Design DDX 3.0
+124126cee840e43c disk 0 0 Microsol Digital Design DDX 3.0
+4880977a441ee6ee disk 0 0 Philips Hitachi MPC-310H
+ffc1bafca38d20ed disk 0 0 Microsol Microsol CDX-2
+658bc7cd4b19bd5f disk 0 0 Philips Mitsubishi ML-30DC/ML-30FD
+2a3d953a423fa513 main 0 0 0 Neos MA-20 (R)
+20100697cc10c3a1 sub 0 0 0 Neos MA-20 (V)
+b344b5b7988f4593 main 0 0 0 MSXpro OPL3 Cartridge v2 (mono)
+9c924cc79b17cfe4 main 0 0 0 MSXpro OPL3 Cartridge v2 (stereo)
+a2f70f911ccaa683 disk 0 0 TC8566AF Panasonic FS-FD1A
+f0e0447a0872a2f0 disk 0 0 Philips Philips NMS 1200
+0b63e9cf99bc2a3d disk 0 0 Philips Philips NMS 1200
+28b683d5f6fd4a59 disk 0 0 Philips Philips VY-0010
+adb90803ba6fd25d disk 0 0 Philips Philips VY-0010
+4a55eb07e1ab8b84 disk 0 0 Philips Philips VY-0010
+bb72819da1160bc3 disk 0 0 Sanyo Sanyo MFD-001
+737a06b3ada62942 main 0 0 0 Sega B-30
+a43aef367857a681 main 0 0 0 Sega B-30
+608e8e9ab91c67f7 disk 0 0 Philips Sharp HB-3600
+ab57b4c8e5d47c2a disk 0 0 Philips Sony HBD-50
+2144036d6573d666 disk 0 0 Philips Sony HBD-50
+ba83a80a0041e3a8 disk 0 0 Philips Sony HBK-30
+a337c9aede83cf68 disk 0 0 Spectravideo Spectravideo SVI-707
+2cb1c373753d792b disk 0 0 Spectravideo Spectravideo SVI-707
+d03ea188cb0d6cfc disk 0 0 SunriseIDE Sunrise ATA-IDE (Nextor 2)
+f7c1ba07590dd12e disk 0 0 SunriseIDE Sunrise ATA-IDE (Nextor 2)
+a879f4caefbcb1bf disk 0 0 SunriseIDE Sunrise ATA-IDE (Nextor 2)
+dca824d7b0ddf25c disk 0 0 SunriseIDE Sunrise ATA-IDE (Nextor 2)
+d3a4375ff5f58cf5 disk 0 0 SunriseIDE Sunrise ATA-IDE (Nextor 2)
+61cba1680ac6cb44 disk 0 0 SunriseIDE Sunrise ATA-IDE (Nextor 2)
+7721aa8a6c2a2dc4 disk 0 0 SunriseIDE Sunrise ATA-IDE (Nextor 3)
+d9c82e091b5fa1b5 disk 0 0 National Talent DPF-550
+b88c507720a0617a disk 0 0 Toshiba Toshiba HX-F101PE
+e7cf9f5505d48a2e disk 0 0 Yamaha Yamaha FD-03
+ea3c1d20310e7fba disk 0 0 Yamaha Yamaha FD-03
+9ac588d5f820daad disk 0 0 Yamaha Yamaha FD-03
+5a5cc35ffb7f78ef disk 0 0 Yamaha Yamaha FD-03
+4b08a057e5863ade disk 0 0 Sony Yamaha FD-05/FD-051
+9d789166e3caf28e music 0 0 - Panasoft SW-M004
+93e41c7d479bc90c disk 0 0 SunriseIDE Sunrise ATA-IDE
+1c79c8fcfd661394 disk 0 0 SunriseIDE Sunrise ATA-IDE
+51a1467d73d26c91 disk 0 0 SunriseIDE Sunrise ATA-IDE
