@@ -81,7 +81,6 @@ Some of the tests are other people's, and say how well it's doing:
 
 ## What it doesn't do yet
 
-- **Real ROMs haven't been tried.** None were to hand, so what's known about them is from lists of what's in them and from how they're laid out. The same goes for commercial games.
 - **With the free BASIC**, programs that jump into the middle of Microsoft's code, or poke about in its workings, may not run.
 - **Drives** are as National, Philips and Sony, or Toshiba wired them. A disc ROM for another kind of controller is recognised, and the included one used instead. Discs with copy protection need more than a DSK file keeps.
 - **Without a BASIC**, MacMSX doesn't start a tape's machine code by itself.
