@@ -88,6 +88,14 @@ Some of the tests are other people's, and say how well it's doing:
 - **The printer** prints text. Its graphics and control codes are ignored.
 - States can't be swapped with other emulators.
 
-## Licence
+## Licensing
+
+This project is publicly distributed under the GNU General Public License, version 3 or later.
+
+James Randall, as copyright holder, retains the right to distribute and license his original code under alternative terms, including incorporation into proprietary commercial products published under the Playable Things brand.
+
+Third-party components remain subject to their respective licences. This statement does not alter the rights granted to recipients under the GNU General Public License.
+
+The lists of cartridges and ROMs in `core/src/data` are from openMSX, under the GPL, and aren't covered by the statement above: see [Licences](Licences).
 
 GPL 3. C-BIOS and zerobas are under the two-clause BSD licence, and what MacMSX knows about particular cartridges and ROMs is from openMSX, under the GPL: see [Licences](Licences).
