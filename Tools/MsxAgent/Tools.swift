@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 import MsxKit
 
@@ -172,7 +174,7 @@ public final class MsxTools: ToolProvider {
         passes("tape", "Work the tape recorder, or see what's on the tape. CSAVE to a blank one with record, then finish.", ["do": choice("What to do", ["play", "stop", "rewind", "seek", "eject", "record", "finish"]), "seconds": number("Where to seek to"), "path": text("For finish: a CAS file to keep it in")]),
         passes("disc", "What's on a disc, or do something with it: copy files out or in, or start a blank one.",
                ["drive": choice("Which drive (A)", ["A", "B"]), "do": choice("What to do", ["eject", "blank", "protect", "save", "add", "extract", "delete"]), "file": text("The file's name on the disc"), "path": text("For save: a DSK file"), "format": number("For blank: 720 or 360 K (720)"), "on": flag("For protect: on or off (true)"),
-                "from": text("For add: the file on the Mac"), "to": text("For extract: where on the Mac; without it, the contents are given"), "text": flag("For extract: a BASIC program as text")]),
+                "from": text("For add: the file on this computer"), "to": text("For extract: where on this computer; without it, the contents are given"), "text": flag("For extract: a BASIC program as text")]),
         passes("cartridge", "A cartridge that's in: what it is, and which of its banks are where. Or pull it out, save it, say what kind it is, or plug in Konami’s Sound Cartridge.", ["slot": number("1 or 2 (1)"), "do": choice("What to do", ["eject", "sound", "mapper", "save"]), "mapper": choice("For mapper, which restarts the MSX: what switches its banks", Mapper.all.map(\.id)), "path": text("For save: a ROM file")]),
         passes("printer_output", "What the MSX has printed (LPRINT and LLIST).", ["since": number("Only after this many characters")], command: "printer"),
         passes("machine", "Which MSX it is, what’s plugged in, and its ROMs, with what each is for."),

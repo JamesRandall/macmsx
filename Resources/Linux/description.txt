@@ -1,0 +1,6 @@
+Description: MSX, MSX2 and MSX2+ emulator
+ MacMSX emulates the MSX, MSX2 and MSX2+, with cartridges, discs, tapes,
+ a printer and the sound chips that were plugged in. It comes with free
+ ROMs and a BASIC, and has a game library, save states and rewind, a BASIC
+ editor, a debugger that steps backwards, and an MCP server for AI agents
+ (macmsx-mcp).

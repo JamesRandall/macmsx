@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.accidentalfish.MacMSX</id>
+  <name>MacMSX</name>
+  <summary>An MSX, MSX2 and MSX2+ emulator</summary>
+  <developer id="com.jamesdrandall">
+    <name>James Randall</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <url type="homepage">https://github.com/JamesRandall/macmsx</url>
+  <url type="bugtracker">https://github.com/JamesRandall/macmsx/issues</url>
+  <launchable type="desktop-id">com.accidentalfish.MacMSX.desktop</launchable>
+  <description>
+    <p>
+      The home computer that a dozen makers agreed on, in all three of its
+      8-bit generations. It comes with free ROMs, a BASIC and five programs
+      of its own, and plays the cartridges, discs and tapes you own.
+    </p>
+    <ul>
+      <li>Cartridges that know their own mappers, and discs and tapes that load in seconds</li>
+      <li>Save states, rewind, screenshots and movies</li>
+      <li>A debugger that steps backwards, through Z80 or BASIC</li>
+      <li>Tools for AI agents to work the MSX you're watching</li>
+    </ul>
+  </description>
+  <categories>
+    <category>Game</category>
+    <category>Emulator</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>macmsx</binary>
+    <mediatype>application/x-macmsx-cartridge</mediatype>
+    <mediatype>application/x-macmsx-disc</mediatype>
+    <mediatype>application/x-macmsx-tape</mediatype>
+  </provides>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>gamepad</control>
+  </supports>
+</component>

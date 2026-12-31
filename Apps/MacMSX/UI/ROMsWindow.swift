@@ -4,29 +4,13 @@ import SwiftUI
 // The ROMs window: a drop zone that finds an MSX's ROMs in whatever lands on it, what it found, and which are used.
 // (After MacAmiga's.)
 
-/// Adding ROMs, and what came of it.
-@MainActor @Observable
-final class ROMAdder {
-    static let shared = ROMAdder()
-    private(set) var report: ROMs.Report?
-    private(set) var adding = false
-    private(set) var times = 0
-
-    @discardableResult
-    func add(_ urls: [URL]) async -> ROMs.Report {
-        adding = true
-        let r = await ROMs.shared.add(urls)
-        (adding, report) = (false, r)
-        times += 1
-        return r
-    }
+extension ROMAdder {
     func choose() async {
         let p = NSOpenPanel()
         (p.canChooseDirectories, p.canChooseFiles, p.allowsMultipleSelection, p.prompt) = (true, true, true, "Add")
         p.message = "Choose an MSX’s ROMs, folders of them, or ZIPs"
         if p.runModal() == .OK { await add(p.urls) }
     }
-    func clear() { report = nil }
 }
 
 /// Drop ROM files, folders or ZIPs here (or choose them).

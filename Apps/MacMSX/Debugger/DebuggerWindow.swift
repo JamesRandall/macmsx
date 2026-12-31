@@ -407,7 +407,8 @@ private struct RegistersView: View {
                     Text("Flags").foregroundStyle(.secondary)
                     Spacer()
                     ForEach(Array("SZ5H3PNC".enumerated()), id: \.offset) { i, f in
-                        let on = d.flags.count == 8 && Array(d.flags)[i].isUppercase
+                        // (From F itself: 5 and 3 have no capitals to go by.)
+                        let on = (d.main.first { $0.name == "AF" }?.value ?? 0) & (0x80 >> UInt32(i)) != 0
                         Button { if let v = d.main.first(where: { $0.name == "AF" })?.value { d.setRegister("f", "\(v & 0xFF ^ (0x80 >> UInt32(i)))") } } label: {
                             Text(String(f)).font(.system(size: 11, weight: .bold, design: .monospaced)).frame(width: 24, height: 20)
                                 .background(on ? Color.accentColor : Color.primary.opacity(0.07), in: RoundedRectangle(cornerRadius: 4)).foregroundStyle(on ? .white : .secondary)

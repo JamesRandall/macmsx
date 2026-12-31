@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The files MacMSX opens, for the desktop's file manager. (BASIC has a type of the desktop's own.) -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-macmsx-state">
+    <comment>MacMSX save state</comment>
+    <generic-icon name="application-x-generic"/>
+    <glob pattern="*.macmsxstate"/>
+  </mime-type>
+  <mime-type type="application/x-macmsx-cartridge">
+    <comment>MSX cartridge</comment>
+    <generic-icon name="application-x-firmware"/>
+    <glob pattern="*.rom"/>
+    <glob pattern="*.mx1"/>
+    <glob pattern="*.mx2"/>
+  </mime-type>
+  <mime-type type="application/x-macmsx-disc">
+    <comment>MSX disc image</comment>
+    <generic-icon name="media-floppy"/>
+    <glob pattern="*.dsk"/>
+    <glob pattern="*.di1"/>
+    <glob pattern="*.di2"/>
+  </mime-type>
+  <mime-type type="application/x-macmsx-tape">
+    <comment>MSX tape image</comment>
+    <generic-icon name="media-tape"/>
+    <glob pattern="*.cas"/>
+    <glob pattern="*.tsx"/>
+  </mime-type>
+  <mime-type type="text/x-z80-source">
+    <comment>Z80 source</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.z80"/>
+  </mime-type>
+  <mime-type type="text/x-asm">
+    <comment>Assembly source</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.asm"/>
+  </mime-type>
+</mime-info>

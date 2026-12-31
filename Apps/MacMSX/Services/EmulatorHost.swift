@@ -1,6 +1,8 @@
-import MsxKit
 import Foundation
+import MsxKit
+#if os(macOS)
 import QuartzCore
+#endif
 
 /// Runs the MSX on its own thread. Everything else talks to it with
 /// `send` and `ask`, whose closures run there between frames, and reads
@@ -201,8 +203,8 @@ final class EmulatorHost: @unchecked Sendable {
             condition.lock()
             let want = agentInput ?? input, run = agentRun, recorder = self.recorder, (limitless, hurryLoading) = (unlimited, fastLoading)
             condition.unlock()
-            // SHIFT goes down a frame before the key it's for, or the MSX might look between the two.
-            if want.rows[6] & 1 != 0, pressed.rows[6] & 1 == 0 { pressed.rows[6] |= 1 } else { pressed = want }
+            // SHIFT goes down a frame before the key it's for, or the MSX might look between the two. It comes up a frame before a key that's not to have it, too.
+            if (want.rows[6] ^ pressed.rows[6]) & 1 != 0, want.rows[6] & 1 != 0 || zip(want.rows[..<12], pressed.rows[..<12]).contains(where: { $0 & ~$1 != 0 }) { pressed.rows[6] ^= 1 } else { pressed = want }
             // (How far a mouse has moved only counts once.)
             condition.lock()
             for p in 0..<2 where input.rows[12 + p * 4] == PortDevice.mouse.rawValue { input.move(port: p, x: 0, y: 0) }
@@ -220,7 +222,9 @@ final class EmulatorHost: @unchecked Sendable {
             let t = CACurrentMediaTime()
             let lights = s.lights
             if lights.contains(.typing) || hurryLoading && lights.contains(.loading) { hurryUntil = t + 0.05 }
-            let hurrying = t < hurryUntil && recorder == nil
+            // (Not while a key's held: a tap would last long enough there to repeat.)
+            let noKeys = pressed.rows[..<12].allSatisfy { $0 == 0 }
+            let hurrying = t < hurryUntil && recorder == nil && noKeys
             let fast = limitless || hurrying
 
             let n = s.takeAudio(&sound)

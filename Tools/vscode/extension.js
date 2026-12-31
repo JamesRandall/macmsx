@@ -12,6 +12,11 @@ const bundleID = "com.accidentalfish.macmsx";
 function findServer() {
   const set = vscode.workspace.getConfiguration("macmsx").get("server");
   if (set) return Promise.resolve(set);
+  if (process.platform === "linux") {
+    const places = [path.join(process.env.HOME || "", ".local/bin"), ...(process.env.PATH || "").split(path.delimiter), "/usr/bin"];
+    const found = places.map((p) => path.join(p, "macmsx-mcp")).find((p) => fs.existsSync(p));
+    return found ? Promise.resolve(found) : Promise.reject(new Error("MacMSX isn't installed. Install it, or set the server setting to where macmsx-mcp is."));
+  }
   return new Promise((resolve, reject) => {
     execFile("mdfind", [`kMDItemCFBundleIdentifier == "${bundleID}"`], (error, out) => {
       const apps = ["/Applications/MacMSX.app", ...(out || "").split("\n").filter(Boolean)];

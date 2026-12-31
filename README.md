@@ -1,6 +1,6 @@
 # MacMSX
 
-An MSX, MSX2 and MSX2+ for your Mac: a native app in Swift, around an emulator in Rust.
+An MSX, MSX2 and MSX2+ for your Mac, or for Linux: a native app in Swift for each (SwiftUI and Metal, or GTK 4 and libadwaita), around an emulator in Rust.
 
 ![The welcome screen](docs/welcome.jpg)
 
@@ -9,7 +9,7 @@ An MSX, MSX2 and MSX2+ for your Mac: a native app in Swift, around an emulator i
 - **The Game Library.** Your own games, five programs written for MacMSX, and a list of 25 classics to look out. No commercial games are included.
 - **Rewind**, save states, screenshots and movies.
 - **The debugger.** Goes forwards and backwards, through Z80, your source or BASIC. Breakpoints on code, memory, ports, interrupts, crashes, lines of the picture and lines of BASIC, with conditions and log messages; a profiler and a trace; every memory there is; what was written to the video chip and where on the picture; voices you can silence.
-- **BASIC.** Edit the program in the MSX in a Mac window, and watch its variables.
+- **BASIC.** Edit the program in the MSX in a window of its own, and watch its variables.
 - **Agents and editors.** An MCP server and a debug adapter, for the MSX in the window or a hidden one.
 
 ![The included demo, Night Ferry](docs/console.jpg)
@@ -39,9 +39,22 @@ scripts/build-wasm.sh         # the core for browsers, build/wasm/msx.wasm
 
 If the build says `actool isn't working`, run `xcodebuild -runFirstLaunch` once. Until then the app has a plain icon, not a layered one.
 
+### On Linux
+
+MacMSX is a GNOME app on Linux, with the same core, library, debugger and agent tools. Releases have a `.deb` for Ubuntu and Debian (26.04's libraries or later) and a `.tar.xz` with an installer for others, for Intel and Arm. To build it you need Swift 6.2, Rust, GTK 4 and libadwaita:
+
+```sh
+scripts/linux-deps.sh           # what it builds against
+scripts/install-linux.sh        # builds it, and installs it in ~/.local
+```
+
+Shortcuts use Alt where this page has ⌘, as Ctrl is the MSX's. [docs/linux.md](docs/linux.md) has the rest.
+
 ## Keys
 
 Type as you always do; or, in Settings, have each key where it was on an MSX. GRAPH is the left Option, and CODE (or kana) the right. STOP is End or F7, SELECT is Page Up or F6, and INS is Page Down or F8. ⌘J makes the cursor keys, Space and M a joystick; game controllers just work. ⌘V types what's on the clipboard, and ⌘C copies the words on the screen.
+
+On Linux, CTRL is Ctrl, GRAPH is right Alt, CODE is right Ctrl, and left Alt does what ⌘ does here.
 
 ## Agents, and VS Code
 
@@ -58,7 +71,8 @@ claude mcp add macmsx -- /Applications/MacMSX.app/Contents/MacOS/macmsx-mcp --at
 | `core` | The emulator, debugger, assembler and file formats. No clocks, threads or windows: the same input always gives the same result |
 | `ffi`, `Apps/MsxKit` | The core for C, and that for Swift |
 | `cli` | `macmsx-cli`, for scripts: runs things, takes pictures, lists BASIC, looks in cartridges, tapes and discs |
-| `Apps/MacMSX` | The app |
+| `Apps/MacMSX` | The app; its Linux interface is in `Linux/` |
+| `Apps/System` | The libraries it uses on Linux |
 | `Tools/MsxAgent`, `Tools/macmsx-mcp` | The MCP server and debug adapter |
 | `resources/programs` | The included programs |
 | `resources/roms` | The free ROMs |

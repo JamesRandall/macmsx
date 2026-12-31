@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=MacMSX
+GenericName=MSX Emulator
+Comment=The MSX, MSX2 and MSX2+: cartridges, discs, tapes, BASIC and a debugger
+Exec=@EXEC@ %U
+Icon=com.accidentalfish.MacMSX
+Terminal=false
+StartupNotify=true
+Categories=Game;Emulator;
+Keywords=MSX;MSX2;C-BIOS;Emulator;Z80;BASIC;
+MimeType=application/x-macmsx-state;application/x-macmsx-cartridge;application/x-macmsx-disc;application/x-macmsx-tape;text/x-basic;text/x-asm;text/x-z80-source;

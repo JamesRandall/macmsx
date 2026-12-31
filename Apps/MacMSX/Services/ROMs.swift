@@ -1,5 +1,5 @@
-import MsxKit
 import Foundation
+import MsxKit
 
 /// The user's own ROMs: files that MacMSX keeps a copy of, which the core knows by what's in them.
 @MainActor
@@ -44,7 +44,7 @@ final class ROMs {
 
     func add(_ urls: [URL]) async -> Report {
         let (paths, to) = (urls.map(\.path), folder.path)
-        let r = await Task.detached(priority: .userInitiated) { Result { Box(try Msx.command("add_roms", ["paths": paths, "folder": to]) as? JSON ?? [:]) } }.value
+        let r = await Task.detached(priority: .userInitiated) { Result { Handed(try Msx.command("add_roms", ["paths": paths, "folder": to]) as? JSON ?? [:]) } }.value
         look()
         AppSettings.shared.romsNumber += 1
         switch r {
@@ -62,11 +62,14 @@ final class ROMs {
         s.romsNumber += 1
     }
     func remove(_ f: File) throws {
-        try FileManager.default.trashItem(at: f.url, resultingItemURL: nil)
+        try Platform.trash(f.url)
         use(f, true)
         look()
     }
 }
 
 /// JSON, handed from another thread.
-struct Box<T>: @unchecked Sendable { let value: T; init(_ v: T) { value = v } }
+struct Handed<T>: @unchecked Sendable { let value: T; init(_ v: T) { value = v } }
+#if os(macOS)
+typealias Box = Handed
+#endif

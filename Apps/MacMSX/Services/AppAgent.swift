@@ -1,7 +1,7 @@
 import Foundation
 import MsxAgent
 import MsxKit
-import SwiftUI
+import Observation
 
 /// What agents have done here.
 @MainActor @Observable
