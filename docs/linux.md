@@ -66,7 +66,7 @@ In `Apps/MacMSX/Linux`:
 - **The mouse.** Its pointer's hidden and what it does goes to the MSX, but Wayland doesn't let GTK hold it still: it stops at the edges of the picture. Ctrl and Alt together let it go, and so does the menu.
 - **Printing** is with GTK's print dialog, and the paper's drawn with Cairo.
 - **Files and folders** are asked for separately by the library and by the ROMs window, as GTK has a dialog for each. (Dropping them does either.) Copying several files off a disc asks where for one after another.
-- **Updates.** There's no Sparkle: Check for Updates asks GitHub for the latest release and, if it's newer, offers its page.
+- **Updates.** There's no Sparkle, and nothing installs itself. Once a day the app asks GitHub for the latest release, and shows a notification if it's newer, which opens its page; Settings ▸ General turns that off. Check for Updates asks there and then.
 
 ## Testing it where no one sees
 
