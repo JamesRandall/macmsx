@@ -213,7 +213,7 @@ final class Machine {
         let file = workingFile(u, look)
         let from = file != u && FileManager.default.fileExists(atPath: file.path) ? file : u
         let hardware = run ? AppSettings.shared.machine : nil, options = AppSettings.shared.options
-        var a = more.merging(["path": from.path, "start": run, "drive": Self.drive(drive), "slot": slot]) { x, _ in x }
+        var a = more.merging(["path": from.path, "start": run, "drive": Self.drive(drive), "slot": slot]) { _, y in y }
         if let id = look["id"] as? String, a["mapper"] == nil, let m = AppSettings.shared.mappers[id] { a["mapper"] = m }
         // (What's saved to a folder that's standing in for a disc has nowhere to go.)
         if Self.isFolder(u) { a["protected"] = true }
@@ -224,6 +224,7 @@ final class Machine {
             try s.command("options", options)
             // (A state can have changed everything. This does nothing if one hasn't.)
             if let hardware { try s.command("set_machine", hardware) }
+            h.keep(s, drive)
             let r = try s.command("open", a) as? JSON ?? [:]
             if held { h.isPaused = true }
             if r["kind"] as? String == "disc" { h.setFile(drive, Self.isFolder(u) ? nil : file) }
@@ -311,10 +312,15 @@ final class Machine {
         }
     }
 
+    /// An agent's taken these out, or put something else in.
+    func forget(_ gone: [Int]) {
+        for d in gone { if d < 2 { discs[d] = nil } else { cartridges[d - 2] = nil } }
+        mediaNumber += 1
+    }
     func ejectDisc(_ drive: Int) {
         guard let h = host else { return }
         self.do {
-            _ = try h.ask { s in _ = try s.command("disc", ["drive": Self.drive(drive), "do": "eject"]); h.setFile(drive, nil) }
+            _ = try h.ask { s in h.keep(s, drive); _ = try s.command("disc", ["drive": Self.drive(drive), "do": "eject"]); h.setFile(drive, nil) }
             discs[drive] = nil
             mediaNumber += 1
         }

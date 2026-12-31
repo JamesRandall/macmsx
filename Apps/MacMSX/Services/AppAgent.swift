@@ -82,6 +82,11 @@ final class AppAgent: AgentMachine, ToolProvider, @unchecked Sendable {
         return h
     }
     func use<T>(_ body: @escaping (Msx) throws -> T) throws -> T { try host().ask(body) }
+    func command(_ name: String, _ a: [String: Any]) throws -> Any {
+        let (r, gone) = try host().command(name, a)
+        if !gone.isEmpty { DispatchQueue.main.sync { MainActor.assumeIsolated { Machine.shared.forget(gone) } } }
+        return r
+    }
     func advance(seconds: Double, input: Keys?) throws -> [String: Any]? { try host().advance(seconds: seconds, input: input) }
     func setRunning(_ running: Bool) throws {
         try host().isPaused = !running

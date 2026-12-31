@@ -285,12 +285,47 @@ final class EmulatorHost: @unchecked Sendable {
     private func save(_ s: Msx, _ unsaved: inout [Bool]) {
         for d in 0..<4 where unsaved[d] {
             unsaved[d] = false
-            condition.lock(); let u = files[d]; condition.unlock()
-            guard let u else { continue }
-            let r = Result {
-                if d > 1 { try s.ram(slot: d - 2).write(to: u, options: .atomic) } else { _ = try s.command("disc", ["drive": Machine.drive(d), "do": "save", "path": u.path]) }
+            save(s, d)
+        }
+    }
+    private func save(_ s: Msx, _ d: Int) {
+        condition.lock(); let u = files[d]; condition.unlock()
+        guard let u else { return }
+        let r = Result {
+            if d > 1 { try s.ram(slot: d - 2).write(to: u, options: .atomic) } else { _ = try s.command("disc", ["drive": Machine.drive(d), "do": "save", "path": u.path]) }
+        }
+        if case .failure(let e) = r { onDiscSaved?(u, e) } else { onDiscSaved?(u, nil) }
+    }
+
+    // MARK: What agents do to discs
+
+    /// Where the discs were kept when each snapshot was taken. (Only used on the emulation thread.)
+    private var filesThen: [String: [URL?]] = [:]
+    /// A drive as the core has it, from 0.
+    static func drive(_ v: Any?) -> Int { ["B", "B:", "2"].contains("\(v ?? "")".uppercased()) ? 1 : 0 }
+    /// What's been written to a disc in the last moment, before something else goes in. (On the emulation thread.)
+    func keep(_ s: Msx, _ d: Int) { if s.writes(d) > 0 { save(s, d) } }
+    /// A command from an agent, or the Discs window. If it leaves something else in a drive, the file that was there isn't its to write to:
+    /// that's somebody's disc. Says which drives those were.
+    func command(_ name: String, _ a: [String: Any]) throws -> (result: Any, gone: [Int]) {
+        try ask { [self] s in
+            let now = { condition.lock(); defer { condition.unlock() }; return files }(), snapshot = a["name"] as? String ?? "snapshot"
+            var gone: [Int] = switch (name, a["do"] as? String) {
+            case ("disc", "eject"), ("disc", "blank"): [Self.drive(a["drive"])]
+            case ("cartridge", "eject"): [(a["slot"] as? Int ?? 1) == 2 ? 3 : 2]
+            case ("cartridge", "sound"): [(a["slot"] as? Int ?? 1) == 2 ? 3 : 2]
+            // (The discs are put back as they were, which may not be the ones that are in.)
+            case ("restore", _): filesThen[snapshot].map { then in now.indices.filter { d in then[d] != now[d] } } ?? []
+            default: []
             }
-            if case .failure(let e) = r { onDiscSaved?(u, e) } else { onDiscSaved?(u, nil) }
+            gone = gone.filter { now.indices.contains($0) && now[$0] != nil }
+            for d in gone { keep(s, d) }
+            let r = try s.command(name, a)
+            if name == "keep" { filesThen[snapshot] = now }
+            // (What's put on a disc or taken off it from here isn't noticed as the MSX's own writing is.)
+            if name == "disc", ["add", "delete"].contains(a["do"] as? String ?? "") { save(s, Self.drive(a["drive"])) }
+            for d in gone { setFile(d, nil) }
+            return (r, gone)
         }
     }
 

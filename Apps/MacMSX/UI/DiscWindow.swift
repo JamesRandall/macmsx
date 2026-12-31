@@ -85,7 +85,7 @@ struct DiscWindow: View {
         do {
             guard let h = machine.host else { return nil }
             let d = drive
-            let r = try h.ask { try $0.command("disc", a.merging(["do": what, "drive": Machine.drive(d)]) { x, _ in x }) }
+            let r = try h.command("disc", a.merging(["do": what, "drive": Machine.drive(d)]) { x, _ in x }).result
             Task { await load() }
             return r
         } catch { self.error = error.localizedDescription; return nil }

@@ -101,7 +101,7 @@ final class DiscWindow {
         do {
             guard let h = m.host else { return nil }
             let d = drive
-            let r = try h.ask { try $0.command("disc", a.merging(["do": what, "drive": Machine.drive(d)]) { x, _ in x }) }
+            let r = try h.command("disc", a.merging(["do": what, "drive": Machine.drive(d)]) { x, _ in x }).result
             load()
             return r
         } catch { Ask.tell("Discs", error.localizedDescription); load(); return nil }
